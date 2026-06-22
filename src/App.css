@@ -1,0 +1,44 @@
+.appLayout {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--bg-color);
+}
+
+.contentWrapper {
+  flex-grow: 1;
+  margin-left: 280px;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.mainContent {
+  padding: var(--space-6) var(--space-6) var(--space-7) var(--space-6);
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Mobile Sidebar Overlays & Toggles */
+.sidebarOverlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.4);
+  backdrop-filter: blur(2px);
+  z-index: 95;
+}
+
+@media (max-width: 1024px) {
+  .contentWrapper {
+    margin-left: 0;
+  }
+  
+  .sidebarOpen .sidebarOverlay {
+    display: block;
+  }
+
+  .mainContent {
+    padding: var(--space-4);
+  }
+}

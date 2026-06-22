@@ -1,0 +1,49 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  max-width: 420px;
+  margin: var(--space-6) auto;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+  border-top: 4px solid var(--color-danger);
+}
+
+.icon {
+  width: 48px;
+  height: 48px;
+  color: var(--color-danger);
+  margin-bottom: var(--space-4);
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--space-2);
+}
+
+.message {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-5);
+  line-height: 1.5;
+}
+
+.btn {
+  background-color: var(--color-danger);
+  color: white;
+  padding: 10px var(--space-5);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  transition: opacity var(--transition-fast);
+}
+
+.btn:hover {
+  opacity: 0.9;
+}

@@ -1,0 +1,94 @@
+.skeletonGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--space-4);
+  width: 100%;
+}
+
+.skeletonCard {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  height: 280px;
+  overflow: hidden;
+}
+
+.shimmer {
+  background: linear-gradient(90deg, #f1f5f9 25%, #e2e8f0 50%, #f1f5f9 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+}
+
+.title {
+  width: 120px;
+  height: 20px;
+  border-radius: var(--radius-sm);
+}
+
+.badge {
+  width: 80px;
+  height: 18px;
+  border-radius: var(--radius-sm);
+}
+
+.amount {
+  width: 160px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.label {
+  width: 70px;
+  height: 12px;
+  border-radius: var(--radius-sm);
+}
+
+.value {
+  width: 100px;
+  height: 16px;
+  border-radius: var(--radius-sm);
+}
+
+.button {
+  width: 100%;
+  height: 42px;
+  border-radius: var(--radius-md);
+  margin-top: auto;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}

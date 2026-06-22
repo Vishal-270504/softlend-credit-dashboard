@@ -1,0 +1,28 @@
+.segmentedControl {
+  display: flex;
+  background-color: #f1f5f9;
+  padding: 4px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  width: max-content;
+}
+
+.tabButton {
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  padding: 6px var(--space-4);
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+}
+
+.tabButton:hover:not(.activeTab) {
+  color: var(--text-primary);
+}
+
+.activeTab {
+  background-color: var(--card-bg);
+  color: var(--color-accent);
+  box-shadow: var(--shadow-sm);
+}

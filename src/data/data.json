@@ -1,0 +1,107 @@
+{
+  "user": {
+    "name": "Ravi Kumar",
+    "currentScore": 620,
+    "lastUpdated": "22 June 2026"
+  },
+  "factors": [
+    {
+      "id": "utilization",
+      "name": "Credit Utilisation",
+      "current": "87%",
+      "ideal": "Below 30%",
+      "impact": "High",
+      "gain": 35,
+      "action": "Pay down your HDFC credit card below 30% limit."
+    },
+    {
+      "id": "payments",
+      "name": "Payment History",
+      "current": "92%",
+      "ideal": "100%",
+      "impact": "High",
+      "gain": 40,
+      "action": "Set up auto-pay for your outstanding credit card bills and EMIs."
+    },
+    {
+      "id": "mix",
+      "name": "Credit Mix",
+      "current": "1 Account (Unsecured)",
+      "ideal": "3+ Diverse Accounts",
+      "impact": "Medium",
+      "gain": 15,
+      "action": "Add a secured credit card or a short-term secure loan to your profile."
+    },
+    {
+      "id": "age",
+      "name": "Age of Credit",
+      "current": "1.5 Years",
+      "ideal": "5+ Years",
+      "impact": "Low",
+      "gain": 10,
+      "action": "Keep your oldest active credit card account open and in good standing."
+    }
+  ],
+  "offers": [
+    {
+      "id": "kb-micro",
+      "lender": "KreditBee",
+      "amount": 25000,
+      "interestRate": 14.5,
+      "tenure": 6,
+      "processingFee": 500,
+      "minScore": 600,
+      "logo": "KB"
+    },
+    {
+      "id": "mt-flexi",
+      "lender": "MoneyTap",
+      "amount": 100000,
+      "interestRate": 13.99,
+      "tenure": 12,
+      "processingFee": 1500,
+      "minScore": 630,
+      "logo": "MT"
+    },
+    {
+      "id": "bf-personal",
+      "lender": "Bajaj Finserv",
+      "amount": 300000,
+      "interestRate": 12.5,
+      "tenure": 24,
+      "processingFee": 3000,
+      "minScore": 650,
+      "logo": "BF"
+    },
+    {
+      "id": "icici-personal",
+      "lender": "ICICI Bank",
+      "amount": 500000,
+      "interestRate": 11.49,
+      "tenure": 36,
+      "processingFee": 4500,
+      "minScore": 680,
+      "logo": "ICICI"
+    },
+    {
+      "id": "hdfc-premium",
+      "lender": "HDFC Bank",
+      "amount": 1000000,
+      "interestRate": 10.25,
+      "tenure": 60,
+      "processingFee": 9999,
+      "minScore": 720,
+      "logo": "HDFC"
+    },
+    {
+      "id": "sbi-elite",
+      "lender": "State Bank of India",
+      "amount": 1500000,
+      "interestRate": 9.99,
+      "tenure": 72,
+      "processingFee": 5000,
+      "minScore": 750,
+      "logo": "SBI"
+    }
+  ]
+}
